@@ -7,7 +7,7 @@
   "scope": "/",
   "short_name": "AMORIX",
   "start_url": "/",
-  "theme_color": "#0f060f",
+  "theme_color": "#100610",
   "id": "amorix-app",
   "description": "AMORIX es tu asistente inteligente para ligar, analizar conversaciones y crear respuestas con inteligencia artificial."
 }
