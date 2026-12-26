@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100610">
+<title>AMORIX ❤️ | Tu asistente para ligar</title>
+<meta name="description" content="Descubre AMORIX, tu asistente inteligente para conversar, conectar y ligar.">
+<style>
+:root {
+  --pink:#ff2d91;
+  --purple:#a855f7;
+  --bg:#09050d;
+  --card:rgba(255,255,255,.07);
+  --white:#fff;
+  --muted:#c3b4c9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,sans-serif;
+  color:var(--white);
+  background:
+    radial-gradient(ellipse at 15% 10%,#45102f 0,transparent 40%),
+    radial-gradient(ellipse at 85% 35%,#301044 0,transparent 40%),
+    var(--bg);
+  line-height:1.6;
+}
+a{color:inherit;text-decoration:none}
+header{
+  position:sticky;top:0;z-index:10;
+  background:rgba(16,6,16,.92);
+  backdrop-filter:blur(15px);
+  border-bottom:1px solid #ffffff16;
+}
+nav{
+  max-width:1150px;margin:auto;padding:17px 22px;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:20px;
+}
+.logo{font-size:27px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--pink)}
+.links{display:flex;gap:24px;font-size:14px;color:#e8dce9}
+.links a:hover{color:var(--pink)}
+.btn{
+  display:inline-block;padding:14px 23px;border-radius:30px;
+  background:linear-gradient(100deg,var(--pink),var(--purple));
+  color:white;font-weight:bold;border:0;cursor:pointer;
+  box-shadow:0 5px 25px #ff2d9140;
+  transition:.25s;
+}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.12)}
+.btn.secondary{background:#ffffff12;border:1px solid #ffffff30;box-shadow:none}
+.hero{
+  max-width:1150px;margin:auto;padding:95px 22px 85px;
+  display:grid;grid-template-columns:1.1fr .9fr;
+  align-items:center;gap:55px;
+}
+.tag{
+  display:inline-block;color:#ff8ac1;
+  background:#ff2d911c;border:1px solid #ff2d9140;
+  padding:8px 15px;border-radius:30px;font-size:13px;
+  margin-bottom:22px;
+}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.08;margin-bottom:23px}
+h1 span{
+  background:linear-gradient(90deg,var(--pink),#c084fc);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:var(--muted);font-size:18px;max-width:550px;margin-bottom:30px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}
+.visual{
+  min-height:410px;border:1px solid #ffffff20;border-radius:35px;
+  background:linear-gradient(145deg,#ff2d9125,#a855f725);
+  display:flex;align-items:center;justify-content:center;
+  position:relative;overflow:hidden;
+}
+.glow{
+  position:absolute;width:260px;height:260px;border-radius:50%;
+  background:#ff2d91;filter:blur(100px);opacity:.3;
+}
+.phone{
+  position:relative;width:235px;min-height:365px;
+  background:#160d1d;border:3px solid #ffffff35;border-radius:35px;
+  padding:22px 15px;box-shadow:0 20px 70px #0009;
+  transform:rotate(-5deg);
+}
+.phone-logo{text-align:center;font-weight:900;color:var(--pink);font-size:22px;margin-bottom:22px}
+.bubble{padding:12px;border-radius:15px;margin:12px 0;font-size:12px}
+.b1{background:#ffffff13;margin-right:22px}
+.b2{background:linear-gradient(100deg,#b52d82,#7442b9);margin-left:22px}
+.phone small{color:#c7b4ce}
+section{max-width:1150px;margin:auto;padding:75px 22px}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-size:36px;margin-bottom:10px}
+.section-title p{color:var(--muted)}
+.features{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.feature,.panel{
+  background:var(--card);border:1px solid #ffffff16;
+  border-radius:23px;padding:27px;
+  transition:.25s;
+}
+.feature:hover{transform:translateY(-6px);border-color:#ff2d9160}
+.emoji{font-size:32px;margin-bottom:15px}
+.feature h3{margin-bottom:9px}
+.feature p,.panel p{color:var(--muted);font-size:14px}
+.download{
+  text-align:center;border:1px solid #ff2d9140;
+  border-radius:30px;padding:55px 25px;
+  background:linear-gradient(130deg,#ff2d911c,#a855f71c);
+}
+.download h2{font-size:38px;margin-bottom:12px}
+.download p{color:var(--muted);margin-bottom:24px}
+.status{
+  display:inline-block;margin-top:18px;padding:7px 14px;
+  border-radius:20px;background:#ffffff12;color:#ffc2df;font-size:13px;
+}
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+footer{
+  border-top:1px solid #ffffff18;text-align:center;
+  padding:35px 20px;color:var(--muted);font-size:13px;
+}
+footer strong{color:var(--pink)}
+footer a{margin:0 8px}
+@media(max-width:800px){
+  .hero{grid-template-columns:1fr;padding-top:65px;text-align:center}
+  .hero p{margin-left:auto;margin-right:auto}
+  .actions{justify-content:center}
+  .visual{min-height:390px}
+  .features{grid-template-columns:1fr}
+  .links{gap:12px;flex-wrap:wrap;justify-content:center;font-size:12px}
+  nav{flex-direction:column}
+  .info-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+  <a class="logo" href="#inicio">AMORIX<span> ❤️</span></a>
+  <div class="links">
+    <a href="#inicio">Inicio</a>
+    <a href="#funciones">Funciones</a>
+    <a href="#perfil">Perfil</a>
+    <a href="#legal">Legal</a>
+    <a href="#contacto">Contáctanos</a>
+  </div>
+  <a class="btn" href="#descargas">Descargar</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div>
+    <span class="tag">❤️ TU NUEVA FORMA DE CONECTAR</span>
+    <h1>Las mejores conversaciones empiezan con <span>AMORIX.</span></h1>
+    <p>
+      Tu asistente inteligente para ligar. Sube una conversación,
+      descubre nuevas respuestas y expresa lo que sientes con confianza.
+    </p>
+    <div class="actions">
+      <a class="btn" href="#descargas">Descubrir AMORIX ❤️</a>
+      <a class="btn secondary" href="#funciones">Conocer funciones</a>
+    </div>
+  </div>
+  <div class="visual">
+    <div class="glow"></div>
+    <div class="phone">
+      <div class="phone-logo">AMORIX ❤️</div>
+      <small>Tu conversación</small>
+      <div class="bubble b1">Hola, ¿qué haces? 😊</div>
+      <div class="bubble b2">¡Pensando en qué responderte! ❤️</div>
+      <div class="bubble b1">Jajaja, qué lindo/a 😍</div>
+      <div class="bubble b2">AMORIX te ayuda a encontrar las palabras.</div>
+    </div>
+  </div>
+</section>
+
+<section id="funciones">
+  <div class="section-title">
+    <h2>Conoce AMORIX</h2>
+    <p>Herramientas creadas para mejorar tus conversaciones.</p>
+  </div>
+  <div class="features">
+    <article class="feature">
+      <div class="emoji">💬</div>
+      <h3>Respuestas inteligentes</h3>
+      <p>Analiza tus conversaciones y recibe ideas de respuestas con inteligencia artificial.</p>
+    </article>
+    <article class="feature">
+      <div class="emoji">📸</div>
+      <h3>Analiza tus capturas</h3>
+      <p>Sube una imagen de tu conversación y descubre nuevas formas de responder.</p>
+    </article>
+    <article class="feature">
+      <div class="emoji">💎</div>
+      <h3>Sistema de diamantes</h3>
+      <p>Utiliza diamantes dentro de AMORIX para acceder a funciones adicionales.</p>
+    </article>
+    <article class="feature">
+      <div class="emoji">✨</div>
+      <h3>Modo Solo</h3>
+      <p>Obtén ideas y consejos para tus conversaciones.</p>
+    </article>
+    <article class="feature">
+      <div class="emoji">❤️</div>
+      <h3>Modo Partner</h3>
+      <p>Explora herramientas pensadas para conectar y conversar.</p>
+    </article>
+    <article class="feature">
+      <div class="emoji">🔒</div>
+      <h3>Tu cuenta</h3>
+      <p>Accede a tu experiencia personal desde tu cuenta.</p>
+    </article>
+  </div>
+</section>
+
+<section id="descargas">
+  <div class="download">
+    <h2>Descarga AMORIX ❤️</h2>
+    <p>Muy pronto podrás descargar la aplicación oficial para Android desde aquí.</p>
+    <a class="btn" href="#descargas" onclick="alert('El APK todavía está en preparación. ¡Pronto estará disponible!');return false;">
+      Descargar AMORIX APK
+    </a>
+    <div><span class="status">APK en preparación · Android</span></div>
+    <p style="margin-top:22px;font-size:13px">Versión: Próximamente</p>
+  </div>
+</section>
+
+<section id="perfil">
+  <div class="section-title">
+    <h2>Tu espacio AMORIX</h2>
+    <p>Información y ayuda para tu cuenta.</p>
+  </div>
+  <div class="info-grid">
+    <article class="panel">
+      <h3>👤 Perfil</h3>
+      <p>Administra tu información y las opciones de tu cuenta desde la aplicación AMORIX.</p>
+    </article>
+    <article class="panel">
+      <h3>🔑 Contraseña</h3>
+      <p>La recuperación y el cambio de contraseña se gestionan desde el sistema de acceso de la aplicación.</p>
+    </article>
+  </div>
+</section>
+
+<section id="legal">
+  <div class="section-title">
+    <h2>Información legal</h2>
+    <p>Usa AMORIX de manera responsable.</p>
+  </div>
+  <div class="info-grid">
+    <article class="panel">
+      <h3>🔐 Privacidad</h3>
+      <p>La información sobre el tratamiento de datos y privacidad estará disponible en esta sección.</p>
+    </article>
+    <article class="panel">
+      <h3>📄 Términos y condiciones</h3>
+      <p>Las condiciones de uso de AMORIX estarán disponibles aquí antes del lanzamiento público.</p>
+    </article>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="download">
+    <h2>¿Necesitas ayuda?</h2>
+    <p>Pronto podrás contactar con el equipo oficial de AMORIX desde esta sección.</p>
+    <a class="btn secondary" href="mailto:soporte@amorix.app">Contactar soporte</a>
+    <p style="font-size:12px;margin-top:15px">El correo de soporte debe configurarse antes del lanzamiento.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="logo">AMORIX<span> ❤️</span></div>
+  <p>Tu asistente para ligar.</p>
+  <p style="margin:12px">© 2026 AMORIX. Todos los derechos reservados.</p>
+  <a href="#inicio">Inicio</a>
+  <a href="#legal">Legal</a>
+  <a href="#contacto">Contacto</a>
+</footer>
+
+</body>
+</html>
